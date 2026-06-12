@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Bahasa Banjar dan Inggris Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Belajar Bahasa Banjar dan Inggris</h1>
+        <p style="margin: 5px 0 0 0; font-size: 14px; opacity: 0.9;">Kamus, Flashcard, & Kuis Interaktif</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>🔎 Kamus Digital (Inggris - Indo - Banjar)</h2>
+            <div class="search-box">
+                <input type="text" id="inputCari" placeholder="Cari dalam Inggris, Indonesia, atau Banjar...">
+                <button onclick="cariKata()">Cari</button>
+            </div>
+            <div id="hasilKamus" class="result-box"></div>
+        </section>
+
+        <section class="card">
+            <h2>🎴 Flashcard Interaktif</h2>
+            <p>Klik kartu untuk melihat arti dalam Indonesia & Banjar!</p>
+            <div class="flashcard-container">
+                <div class="flashcard" id="flashcard" onclick="flipCard()">
+                    <div class="front" id="cardFront">Word</div>
+                    <div class="back" id="cardBack">Arti</div>
+                </div>
+            </div>
+            <div class="nav-buttons">
+                <button onclick="prevCard()">◀ Sebelumnya</button>
+                <button onclick="nextCard()">Selanjutnya ▶</button>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>🧠 Kuis Kilat</h2>
+            <div id="quiz-container">
+                <p id="pertanyaanKuis">Pertanyaan akan muncul di sini...</p>
+                <div class="options">
+                    <button class="btn-opt" onclick="cekJawaban(0)" id="opt0">Pilihan 1</button>
+                    <button class="btn-opt" onclick="cekJawaban(1)" id="opt1">Pilihan 2</button>
+                    <button class="btn-opt" onclick="cekJawaban(2)" id="opt2">Pilihan 3</button>
+                </div>
+                <p id="feedbackKuis" style="margin-top: 10px; font-weight: bold;"></p>
+                <button onclick="acakKuis()" style="background-color: #4A90E2; margin-top: 10px;">Pertanyaan Lain</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
